@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js"></script>
+    <script src="assets/supersecret.js"></script>
+</head>
+<body>
+    <div id="logoDiv">
+        <button onclick="openStation()" id="stationButton" ></button>
+    <img id="logo" src="assets\img\logo.png" >
+    </div>
+
+    <div id="stationDiv">
+ 
+        <button onclick="closeStation()" id="exitStationButton"></button>
+        <p>Travel from</p>
+        <input id="inputFromStation" type="text" >
+        <p>Travel to</p>
+        <input id="inputToStation" type="text">
+        <button id="setStationButton" onclick="setCustomStations()">Set stations</button>
+    </div>
+    <div id="searchstationDiv"> </div>
+    <div id="searchedStations" overflow="auto"></div>
+    <main>
+        <div id="away" >
+            <Button onclick="travelFromSchool()">Skola</Button>
+
+        </div>
+        <div id="home" >
+            <Button onclick="travelFromHome()">Hem</Button>
+
+        </div>
+    </main>
+    <div id="modal" class="">
+        <button id="closeModal" onclick="closeModal()" ></button>
+
+
+            <div id="busLine" class="">
+                <h2 id="busNumber"></h2>
+            </div>
+                <div id="timeToDiv" class="">
+                <h2 id="timeToHeader">Avgår om:</h2>
+                <h2 id="timeTo"></h2>
+            </div>
+                <div id="arrivalTimeDiv" class="">
+                <h2 id="arrivalTimeHeader">Framme vid:</h2>
+                <h2 id="arrivalTime"></h2>
+            </div>
+            
+            <div id="travelTimeDiv" class="">
+                <h2 id="travelTimeHeader">Restid:</h2>
+                <h1 id="travelTime"></h1>
+            </div>
+        </div>
+</body>
+</html>
